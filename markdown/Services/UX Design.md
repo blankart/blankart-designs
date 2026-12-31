@@ -1,7 +1,7 @@
 # image
 
-/Web Development.png
+/Web Development.svg
 
 # content
 
-Want to create a website for your business? Our designs are created to cater the best experience for our users while balancing the goals of your business.
+Want to create a website for your business? Our designs are created to deliver the best experience for your users while balancing the goals of your business.

@@ -1,6 +1,6 @@
 # description
 
-We design eye catching posters and banners in line with our client's theme.
+We design eye-catching posters and banners in line with our client's theme.
 
 # image
 

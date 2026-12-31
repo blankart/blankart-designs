@@ -1,30 +1,51 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/zeit/next.js/tree/canary/packages/create-next-app).
+# Blankart Designs
 
-## Getting Started
+The studio's portfolio website. Built with Next.js; every page is made ahead of time from the files in `markdown/`.
 
-First, run the development server:
+## Run it on your computer
 
-```bash
-npm run dev
-# or
-yarn dev
-```
+You need Node 22.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+    npm install
+    npm run dev
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+Then open http://localhost:3000. The first run prepares the web-sized pictures and takes a little longer.
 
-## Learn More
+To check the finished version: `npm run build`, then `npm start`.
 
-To learn more about Next.js, take a look at the following resources:
+## Add a picture
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Put the file (JPG or PNG) in `markdown/Portfolio/<Category>/`.
+2. Restart `npm run dev` (or push; the site rebuilds itself).
 
-You can check out [the Next.js GitHub repository](https://github.com/zeit/next.js) - your feedback and contributions are welcome!
+Pictures appear in file-name order. To change a category's cover, write the file name under `# image` in that folder's `Index.md`.
 
-## Deploy on Vercel
+Keep your original large files. Small web copies are made automatically in `public/generated/` (not saved in git).
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/import?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Edit text
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+| What | File in `markdown/` |
+| --- | --- |
+| Home headline and line under it | `Heading.md`, `Subheading.md` |
+| Services | `Services/<Service name>.md` (the file name is the title) |
+| What we offer, Quality, Performance | `Descriptions.md` |
+| Home slideshow pictures | `IndexImages.md`, files in `Index Images/` |
+| Testimonials intro and quotes | `Testimonials.md`, `Testimonials/*.md` |
+| Showcase headline | `Portfolio/Heading.md` |
+| Category description | `Portfolio/<Category>/Index.md` |
+
+Keep the `# name` lines as they are and change only the text under them. The copyright year updates each time the site is built.
+
+## New category
+
+Make a folder in `markdown/Portfolio/` with its pictures and an `Index.md`:
+
+    # description
+
+    A sentence about this kind of work.
+
+    # image
+
+    cover-file-name.jpg
+
+It gets a default colour and shows its cover picture. To give it its own colour or hand-picked pictures, edit `lib/art.js`.

@@ -1,6 +1,6 @@
 # image
 
-/NodeReactJS Development.png
+/NodeReactJS Development.svg
 
 # content
 
