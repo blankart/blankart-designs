@@ -1,7 +1,7 @@
 # image
 
-/NodeReactJS Development.png
+/NodeReactJS Development.svg
 
 # content
 
-We build optimized and secured back-end server using NodeJS + ExpressJS. We make sure that all components will go through unit testing.
+We build optimized and secure back-end servers using NodeJS and ExpressJS. We make sure that all components go through unit testing.

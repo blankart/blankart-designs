@@ -1,6 +1,6 @@
 # description
 
-We create graphic designs to help spice up social meedia posts.
+We create graphic designs to help spice up social media posts.
 
 # image
 

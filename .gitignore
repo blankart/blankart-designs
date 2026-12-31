@@ -11,7 +11,6 @@
 # next.js
 /.next/
 /out/
-!public/
 
 # production
 /build
@@ -28,3 +27,6 @@ yarn-error.log*
 # Environment Variables
 .env
 .env.build
+
+# pictures made from markdown/ and assets/ by scripts/images.mjs
+/public/generated/

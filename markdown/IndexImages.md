@@ -1,11 +1,11 @@
 # image1
 
-/t-shirt1.jpg
+t-shirt1.jpg
 
-# index2
+# image2
 
-/t-shirt2.jpg
+t-shirt2.jpg
 
-# index3
+# image3
 
-/t-shirt3.jpg
+t-shirt3.jpg

@@ -1,15 +1,7 @@
-const withOptimizedImages = require("next-optimized-images");
-module.exports = withOptimizedImages({
-  webpack: (config, { isServer }) => {
-    if (!isServer) {
-      config.node = {
-        fs: "empty",
-      };
-    }
-    // config.module.rules.push({
-    //   test: /\.(jpe?g|png|gif|svg)$/i,
-    //   loader: "file-loader?name=app/images/[name].[ext]",
-    // });
-    return config;
-  },
-});
+/** @type {import('next').NextConfig} */
+module.exports = {
+  reactStrictMode: true,
+  turbopack: { root: __dirname },
+  // Back and forward return to where you were on the page.
+  experimental: { scrollRestoration: true },
+};
